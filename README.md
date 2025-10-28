@@ -1,0 +1,1 @@
+# dkpyqt6-g-ncelleme
